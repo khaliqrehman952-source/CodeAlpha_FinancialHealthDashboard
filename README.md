@@ -35,6 +35,8 @@ cost, profit, and segment data across multiple countries and time periods.
 
 ## 📸 Screenshots
 ![Dashboard Overview](screenshots/page1_overview.png)
+
+
 ![Breakdown Page](screenshots/page2_breakdown.png)
 
 ## 🔗 About the Internship
@@ -43,4 +45,4 @@ Internship Program**, focusing on real-world business intelligence
 and data visualization skills.
 
 ## 👤 Author
-Wajid — [LinkedIn Profile Link]
+Wajid — [[LinkedIn Profile Link](https://www.linkedin.com/in/wajid-rehman-4793822b1?utm_source=share_via&utm_content=profile&utm_medium=member_ios)]
