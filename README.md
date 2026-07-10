@@ -45,4 +45,4 @@ Internship Program**, focusing on real-world business intelligence
 and data visualization skills.
 
 ## 👤 Author
-Wajid — [[LinkedIn Profile Link](https://www.linkedin.com/in/wajid-rehman-4793822b1?utm_source=share_via&utm_content=profile&utm_medium=member_ios)]
+Wajid Rehman — [[LinkedIn Profile Link](https://www.linkedin.com/in/wajid-rehman-4793822b1?utm_source=share_via&utm_content=profile&utm_medium=member_ios)]
